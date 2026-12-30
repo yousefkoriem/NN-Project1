@@ -1,0 +1,10 @@
+title: NN-Project1 — IMDB Sentiment Analysis
+exclude:
+  - data
+  - models
+  - notebooks
+  - results/models
+  - results/tables
+  - uv.lock
+  - pyproject.toml
+  - main.py
